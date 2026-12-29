@@ -680,8 +680,10 @@
   text-decoration: none;
 }
 
+/* The search box sits inside .doc, so the orange .doc a:hover would win */
 .boostlook .search-result-document-hit > a:hover {
   background: transparent;
+  color: inherit;
 }
 
 .boostlook .search-result-document-hit .search-result-section-title {
