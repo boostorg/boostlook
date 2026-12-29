@@ -22,7 +22,7 @@ html:not(.v3):has(.boostlook) {
  * Font Loading Strategy:
  * - Multiple source paths for resilient loading
  * - Variable fonts for optimal performance
- * - Font-display: block to prevent FOIT (Flash of Invisible Text)
+ * - Font-display: swap so text stays visible while fonts load (no FOIT)
  */
 
 /* Noto Sans Display - Regular */
@@ -32,7 +32,7 @@ html:not(.v3):has(.boostlook) {
   font-weight: 100 900;
   font-stretch: 62.5% 100%;
   font-variation-settings: "wght" 400, "wdth" 62.5;
-  font-display: block;
+  font-display: swap;
   src: url("../font/NotoSansDisplay.ttf") format("truetype"),
     url("/static/font/notosans.woff2") format("woff2"),
     url("../../../../tools/boostlook/notosans.woff2") format("woff2"),
@@ -50,7 +50,7 @@ html:not(.v3):has(.boostlook) {
   font-weight: 100 900;
   font-stretch: 62.5% 100%;
   font-variation-settings: "wght" 400, "wdth" 62.5;
-  font-display: block;
+  font-display: swap;
   src: url("../font/NotoSansDisplay-Italic.ttf") format("truetype"),
     url("/static/font/notosans_ext.woff2") format("woff2"),
     url("../../../../tools/boostlook/notosans_ext.woff2") format("woff2"),
@@ -67,7 +67,7 @@ html:not(.v3):has(.boostlook) {
   font-style: normal;
   font-weight: 100 900;
   font-stretch: 75% 125%;
-  font-display: block;
+  font-display: swap;
   src: url("../font/MonaSansVF.ttf") format("truetype"),
     url("/static/font/v3/mona-sans/mona-sans-vf.ttf") format("truetype"),
     url("../../../../tools/boostlook/MonaSansVF.woff2") format("woff2");
@@ -78,7 +78,7 @@ html:not(.v3):has(.boostlook) {
   font-family: "Monaspace Neon";
   font-style: normal;
   font-weight: 400;
-  font-display: block;
+  font-display: swap;
   src: url("../font/MonaspaceNeonFrozen-Regular.ttf") format("truetype"),
     url("/static/font/MonaspaceNeon-Var.woff2") format("woff2"),
     url("../../../../tools/boostlook/MonaspaceNeon-Var.woff2") format("woff2"),
@@ -94,7 +94,7 @@ html:not(.v3):has(.boostlook) {
   font-family: "Monaspace Xenon";
   font-style: italic;
   font-weight: 400;
-  font-display: block;
+  font-display: swap;
   src: url("../font/MonaspaceXenonFrozen-Italic.ttf") format("truetype"),
     url("/static/font/MonaspaceXenon-Var.woff2") format("woff2"),
     url("../../../../tools/boostlook/MonaspaceXenon-Var.woff2") format("woff2"),

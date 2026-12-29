@@ -196,6 +196,19 @@
   display: flex;
 }
 
+/* site.css only sets min-width: 0 on .doc from 1024px up. Below that, the
+   flex item's min-width: auto lets a long code line stretch the article
+   past the viewport and clip the text (#190). */
+.boostlook #content:has(.toc.sidebar) > .doc {
+  min-width: 0;
+}
+
+/* site.css sets .doc { color: #000 }. Paragraphs get their own color, but
+   footnotes inherit that black and vanish in dark mode (#185). */
+.boostlook .doc #footnotes {
+  color: var(--text-main-text-body-secondary, #585A64);
+}
+
 /* Hide the Antora on-page TOC sidebar; the article reclaims the width */
 .boostlook .toc.sidebar {
   display: none;
